@@ -1,0 +1,68 @@
+2c6add7eaa979243c5b2d05cefec5977  001 - Barbarian II (Europe) (1990).cpr
+10774b497c40ade7fb653f6e2b284195  002 - Batman The Movie (Europe) (1990).cpr
+0a527172192c50c2fd2567bdbcb7acd0  003 - Burnin' Rubber (Europe) (1990).cpr
+9f4da70d77fdd48d98370e954bd318c1  004 - Crazy Cars II (Europe) (1990).cpr
+b3fbaa7f42e29153119fa386189e7c0c  005 - Fire and Forget II (Europe) (1990).cpr
+ad9677338b94d3669272b8dee13aed68  006 - Klax (Europe) (1990).cpr
+5e18976ee9758f701e03e6c2b0acddc7  007 - Mystical (Europe) (1990).cpr
+dd485c05318e7aa0552e788b399ca6a6  008 - Navy Seals (Europe) (1990).cpr
+948c164a36bbbcefa1fe38bf4f8af468  009 - No Exit (Europe) (1990).cpr
+77c530c537dfbbe154dfa2d87d9e5eba  010 - Operation Thunderbolt (Europe) (1990).cpr
+bc2fe038d7d0d8ce232730db74d86291  011 - Pang (Europe) (1990).cpr
+4ef8e3bad124d62caec4f24d619cd9be  012 - Pang (Plus) (Europe) (1990).cpr
+f9a62b9f6421d1ffae3616d9be7d13ae  013 - Plotting (Europe) (1990).cpr
+9b0b89daefae7d7ffb6324e3d47059f0  014 - Pro Tennis Tour (Europe) (1990).cpr
+2406314c5273bb225069a17e424cf18f  015 - Robocop 2 (Europe) (1990).cpr
+4f79690cb1cfb2fa59be9094e2438309  016 - Skeet Shoot (Europe) (1990).cpr
+599eed2f04995ee842163fd454654d59  017 - Switchblade (Europe) (1990).cpr
+632e92fd6773a701e784754118ac7ea1  018 - Tennis Cup 2 (Europe) (1990).cpr
+40124da6f0c49118fd8ac9e9dde4d340  019 - The Enforcer (Europe) (1990).cpr
+4ddd73649fc989bee9eb9ed3ffc5227c  020 - Tintin on the Moon (Europe) (1990).cpr
+2e8564e222e5599476263fea242b6893  021 - Wild Streets (Europe) (1990).cpr
+29158f6e3a54f8e424721c092e55051c  022 - World of Sports (Europe) (1990).cpr
+81aa76bf8fb23bb7724a7c1add3d3370  023 - Copter 271 (Europe) (1991).cpr
+6def541cc9f77cea248ba7ea73c4d679  024 - Dick Tracy (Europe) (1991).cpr
+f53a3ea13ae27afef72515baac2b63d9  025 - Panza Kick Boxing (Europe) (1991).cpr
+34e33dd966b86bbac68c055f6dabf1e8  026 - Super Pinball Magic (Europe) (1991).cpr
+ce6c38e22e3ca8327fe6c7b5c03f7da1  027 - Blue Angel 69 (UK 2010) (2010).cpr
+1451d18101914bd3d2e03682024ac078  028 - Bears! (2017).cpr
+b99eda070f7409a82e597d666f133052  029 - Solomon's Key (2017).cpr
+8610136a82474779536c4340ce936de8  030 - Ghosts 'n Goblins (2018).cpr
+6a764e7c4ae2dec71f412dca9578fc09  031 - Puzznic (2018).cpr
+1e2331e1bbfe639ab37b27cc75766fc4  032 - Striker In The Crypts Of Trogan (2018).cpr
+a5add72d7f453ddc8037b6963172287c  033 - El Linaje Real (2019).cpr
+73196348006b7d5a65f1248bcc5fc188  034 - Hexavirus (v0) (UK) (2019).cpr
+3767b49c61a18274ff15a4b49a27ae93  035 - Legend of Steel (2019).cpr
+5399ab5b918da53ea101f9410b757ddb  036 - OPQA vs QAOP - The Final Battle (2019).cpr
+060740b11a39feb57616da28c00f468b  037 - Phantomas 2.0 (2019).cpr
+8783dd53ce34c479d1a968a4a85d065f  038 - 77 Attempts Plus (v2) (2020).cpr
+ce4189dc0f1935f850640482ac8ae7fe  039 - Alcon 2020 (v1.0) (2020).cpr
+e28e97d49b92d3e07eba762b7bfc0eef  040 - Cauldron II (2020).cpr
+d7fb6788266ee5bd422ed97a6d81a876  041 - Chevy Chase (2020).cpr
+f1729e7a667622b79b00bec3a274e8f1  042 - Fluff (2020).cpr
+c45049e8a8cb83373c81e09e60ea7ac3  043 - GameOver (2020).cpr
+0b84894f825e348fa165624db62dcd7a  044 - Invasion of the Zombie Monster (2020).cpr
+87b69f4f944c84f92ad16779059019c8  045 - Jarlac (2020).cpr
+6700f07103d68ae6ed417f91c7010591  046 - Monument (2020).cpr
+886c0800ae1b08c29937aabb8409d9e9  047 - Piccrocs (2020).cpr
+c55fc3edd1c95c3ca95b2a8fd812de11  048 - Sorcerers (2020).cpr
+d7ea6664cbf825d6ddf74a8577dd553b  049 - Konami's Ping Pong (2021).cpr
+34d71d15f0c7a9316b3e8c0aed16b70d  050 - Puzzle Bobble (v1.2) (UK) (2021).cpr
+22fb961e9dd567bd797cee631bb27857  051 - Tom Brady's Quarterback (GX4000) (2021).cpr
+ff8e589439aa206e6fd3542f4c28dc1f  052 - Blinky's Scary School (GX4000) (v1.3) (2022).cpr
+135f43c0df3b0e56c6ad6dd1f5db9ef5  053 - Hyperdrive (2022).cpr
+7da458ce9df009af4de262058cf0742f  054 - Lala (2022).cpr
+4ec986f9f70ca9873b316c233914725e  055 - Missile Command 2022 (GX4000) (2022).cpr
+96d7978b6957951eb6bae8b23281a52a  056 - Titanic Blinky (GX4000) (v3) (2022).cpr
+bbd5fe74f0cacf239f5ed57d5fd3d737  057 - Yie Ar Kung Fu Turbo (GX4000) (2022).cpr
+be506001b66639280a91a08f12ebe6ac  058 - Baba's Palace (v2) (2023).cpr
+eae9dd828035842483841928d4585403  059 - Ghost Trick (UK) (2023).cpr
+522c8d37aba8c49f49483f6510ea3659  060 - Ghost Trick (Delirium Edition) (UK) (2023).cpr
+1ede4b7129f4572832e25bd957e7d09e  061 - Kung-Fu Master (GX4000) (v2) (2023).cpr
+5d09b701bfa3f3b40e8e93b548ed9f17  062 - Octopus (UK) (2023).cpr
+f853fb0cb12f3a38ffd2eba4d65cb9cf  063 - Octopus 21 (GX4000) (2023).cpr
+a4b44cb8bd321594b669c5b2b7a1c1f7  064 - TacticsGX (2023).cpr
+7d6bb76a7c7dca9e1f93bd97d6d64eb0  065 - The Abbey of Crime (GX4000) (2023).cpr
+19ff2d44c04bfcc7bffb383139bd3593  066 - Foggy's Quest To Narg And Back Again! (UK) (2024).cpr
+039e3daa1958c4cb6066e90357875514  067 - Mandarin 2 Limoncellos Revenge (UK) (2024).cpr
+da8af680ff54a195713313e1522f2c99  068 - Oh Chute (2024).cpr
